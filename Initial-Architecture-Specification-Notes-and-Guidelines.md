@@ -13,6 +13,7 @@
 * KVM GUI Management Tool - Virtual Machine Manager
 * IDS & IPS - Snort or Suricata
 * User Authentication and Access Control - OpenLDAP or 389 Directory Server
+* 2 Factor Authentication - Wikid Systems?
 
 #### Infrastructure Guidelines
 * SE Linux always enabled
@@ -30,7 +31,3 @@
   * Use Same Platform Ideally for Both
   * Extensibility is important for future growth
   * Monitoring and Alerting Capabilities
-
-####  Open Questions as of 12/26/2015
-
-* 2 Factor Authentication - Wikid Systems?

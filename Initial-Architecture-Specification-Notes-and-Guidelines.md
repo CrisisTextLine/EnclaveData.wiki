@@ -11,6 +11,8 @@
 * Monitoring - Icinga 2
 * Centralized Logging - ELK Stack
 * KVM GUI Management Tool - Virtual Machine Manager
+* IDS & IPS - Snort or Suricata
+* User Authentication and Access Control - OpenLDAP or 389 Directory Server
 
 #### Infrastructure Guidelines
 * SE Linux always enabled
@@ -30,6 +32,5 @@
   * Monitoring and Alerting Capabilities
 
 ####  Open Questions as of 12/26/2015
-* IDS & IPS - Research and Come up with 3 options
+
 * 2 Factor Authentication - Wikid Systems?
-* OpenLDAP or 389 Directory Server - User Authentication and Access Control

@@ -9,6 +9,8 @@
 * OpenLDAP - User Authentication and Access Control
 * IP Tables - Server Level Firewall
 * SE Linux - Server Level service auditing
+* Monitoring - Icinga 2
+* Centralized Logging - ELK Stack
 
 #### Infrastructure Guidelines
 * SE Linux always enabled
@@ -30,6 +32,4 @@
 ####  Open Questions as of 12/11/2015
 * IDS & IPS - Research and Come up with 3 options
 * KVM Management Tools - Research Options, Open Source Preferable
-* Centralized Logging - ELK or EFK stack - Other Options?
-* Monitoring - Icinga or OpenNMS?
 * 2 Factor Authentication - Wikid Systems?

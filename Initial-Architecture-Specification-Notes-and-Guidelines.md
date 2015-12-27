@@ -6,11 +6,11 @@
 * Jenkins - Continuous Integration
 * Nginx - Load-Balancer and Web-Server
 * PostgreSQL - Databases
-* OpenLDAP - User Authentication and Access Control
 * IP Tables - Server Level Firewall
 * SE Linux - Server Level service auditing
 * Monitoring - Icinga 2
 * Centralized Logging - ELK Stack
+* KVM GUI Management Tool - Virtual Machine Manager
 
 #### Infrastructure Guidelines
 * SE Linux always enabled
@@ -29,7 +29,7 @@
   * Extensibility is important for future growth
   * Monitoring and Alerting Capabilities
 
-####  Open Questions as of 12/11/2015
+####  Open Questions as of 12/26/2015
 * IDS & IPS - Research and Come up with 3 options
-* KVM Management Tools - Research Options, Open Source Preferable
 * 2 Factor Authentication - Wikid Systems?
+* OpenLDAP or 389 Directory Server - User Authentication and Access Control

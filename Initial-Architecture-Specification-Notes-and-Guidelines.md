@@ -12,7 +12,7 @@
 * Centralized Logging - ELK Stack
 * KVM GUI Management Tool - Virtual Machine Manager
 * IDS & IPS - Snort or Suricata
-* User Authentication and Access Control - OpenLDAP or 389 Directory Server
+* User Authentication and Access Control - OpenLDAP
 * 2 Factor Authentication - Wikid Systems?
 
 #### Infrastructure Guidelines

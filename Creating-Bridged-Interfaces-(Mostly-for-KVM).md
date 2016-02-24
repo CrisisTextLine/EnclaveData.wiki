@@ -4,18 +4,18 @@
 
 * Assuming interfece `em1` and bridge `br0`, in `/etc/sysconfig/network-scripts/ifcfg-em1`, modify to:
 
-```
-# BOOTPROTO="dhcp" (or whatever protocol)
-BRIDGE=br0 (or whatever name)
-```
+   ```
+   # BOOTPROTO="dhcp" (or whatever protocol)
+   BRIDGE=br0 (or whatever name)
+   ```
 
 * Assuming creation of bridge interface `br0`, create /etc/sysconfig/network-scripts/ifcfg-br0:
 
-```
-DEVICE=br0
-BOOTPROTO=dhcp
-ONBOOT=yes
-TYPE=Bridge
-```
+   ```
+   DEVICE=br0
+   BOOTPROTO=dhcp
+   ONBOOT=yes
+   TYPE=Bridge
+   ```
 
 * The good old `systemctl restart network`
